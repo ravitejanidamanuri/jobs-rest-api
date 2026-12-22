@@ -11,7 +11,8 @@ A CRUD API for job listings, built with Python, FastAPI and SQLite.
 
 ## Run
 
+```
 pip install -r requirements.txt
 uvicorn main:app --reload
-
+```
 Open http://127.0.0.1:8000/docs
